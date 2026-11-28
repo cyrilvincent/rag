@@ -4,6 +4,7 @@
 *large*
 large/**
 *.env
+.env
 *.secret
 .venv
 .idea
