@@ -1,0 +1,7 @@
+python 3.12 Webui: Requires-Python >=3.11,<3.13.0a1
+Sauf à utiliser docker
+
+Install ollama
+https://ollama.com/download/windows
+windows powershell : irm https://ollama.com/install.ps1 | iex
+linux : curl -fsSL https://ollama.com/install.sh | sh
