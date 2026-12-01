@@ -15,3 +15,4 @@ AgentExecutor ne fonctionne plus
 requirement15.txt
 Python 3.13
 LCEL
+pip install -r requirements15.original.txt
