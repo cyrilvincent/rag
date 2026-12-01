@@ -1,0 +1,12 @@
+TP Chapitre 1 : Installer les prérequis
+Créer un projet Python <= 3.13 avec venv
+pip install -r requirements15.original.txt
+jupyter lab
+
+TP Chapitre 2 : Accéder à un LLM par API
+Créer un fichier vide .env à la racine du projet
+Copier coller le code paratagé dans la discussion teams dans le .env
+Copier depuis mon git ch_02_mistral.ipynb à la racine de votre projet
+Depuis jupyter executer ch02_mistral.ipynb
+Facultatif, tester les autres fichier ch02 sauf ch02_openai_service.py
+Lire ch02_openai_service.py et le comprendre, voir l'executer
