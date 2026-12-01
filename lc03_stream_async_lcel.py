@@ -10,12 +10,20 @@ llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
 prompt = ChatPromptTemplate.from_template("Explique {sujet} en une phrase.")
 chain = prompt | llm | StrOutputParser()
 
-# 1. On déclare une fonction asynchrone
+
 async def main():
+    await batch()
+    await stream()
+
+
+# 1. On déclare une fonction asynchrone
+async def batch():
     # Appel par lots asynchrone avec 'await' et '.abatch()'
     resultats_batch = await chain.abatch([{"sujet": "un token"}, {"sujet": "le cosinus"}])
     print("Résultats du batch :", resultats_batch)
 
+
+async def stream():
     print("\nRésultat du stream :")
     # Streaming asynchrone avec 'async for' et '.astream()'
     async for chunk in chain.astream({"sujet": "un token"}):
