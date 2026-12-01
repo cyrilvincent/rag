@@ -10,3 +10,7 @@ Copier depuis mon git ch_02_mistral.ipynb à la racine de votre projet
 Depuis jupyter executer ch02_mistral.ipynb
 Facultatif, tester les autres fichier ch02 sauf ch02_openai_service.py
 Lire ch02_openai_service.py et le comprendre, voir l'executer
+
+TP Chapitre lc02 : Créer des prompts et des templates de prompt
+lc02_*
+Créer un template qui vous interesse
