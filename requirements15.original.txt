@@ -21,5 +21,6 @@ tensorflow_hub
 transformers
 psycopg2
 dotenv
+pandas
 
 
