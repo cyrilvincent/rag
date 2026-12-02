@@ -40,3 +40,13 @@ y = [[1, 0],
      [0, 1]]
 
 
+abcdefghijklmnopqrstuvwxyz
+chunk=10 overloap=0 : abcdefghij + klmnopqrstu + vwxyz
+chunk=10 overlap=5 : abcdefghij + fghijklmno + klmnopqrstu + ...
+
+TP ch08
+Créer un nouveau notebook
+S'inspirer fortement de ch08_textloader_langchain.ipynb
+Loader le petit prince
+Splitter en 1000 + 100 overlap
+Afficher les chunks
