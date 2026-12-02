@@ -14,3 +14,23 @@ Lire ch02_openai_service.py et le comprendre, voir l'executer
 TP Chapitre lc02 : Créer des prompts et des templates de prompt
 lc02_*
 Créer un template qui vous interesse
+
+TP Chapitre lc03 : LCEL
+Charger les 5000 premiers caractères du petit prince
+Faire un prompt qui resume en 20 mots le petit prince
+Tester invoke
+Faire un promptqui traduit en anglais + invoke
+Tester batch (resume + traduction)
+Tester le stream
+
+2 000 neurones
+2 layers de 1 000  neurones
+nb neurones = 2 * 1 000 = 2 000
+nb variable = nb connexion = 1000 * 1000 = 1 000 000
+
+2 000 neurones
+200 layers de 10 neurones
+nb neurones = 10 * 200 = 2 000 neurones
+nb variable = 100 * 200 = 20 000 variables
+
+
