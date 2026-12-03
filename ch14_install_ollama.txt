@@ -1,0 +1,14 @@
+Install ollama
+https://ollama.com/download/windows
+windows powershell : irm https://ollama.com/install.ps1 | iex
+linux : curl -fsSL https://ollama.com/install.sh | sh
+
+Start Ollama
+ollama run ministral-3:3b
+ollam list
+
+WebUI sans docker (python <=3.12)
+pip install open-webui
+open-webui serve
+localhost:8080
+Ecoute sur le port 11434 par défaut sinon env : OLLAMA_BASE_URL=http://localhost:11434

@@ -18,6 +18,8 @@ services:
       - ./data:/app/data
     env_file:
       - .env
+    cpu_percent: 50
+    mem_limit: 5g
 
 
 # docker-compose -f lo05_docker-compose.yaml up --build
