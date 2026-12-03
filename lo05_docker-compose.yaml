@@ -1,0 +1,23 @@
+services:
+  langchain_nginx:
+      build:
+        context: .
+        dockerfile: ./lo05_Dockerfile.nginx
+      depends_on:
+        - langchain_wsgi
+      ports:
+        - 80:80
+
+  langchain_wsgi:
+    build:
+      context: .
+      dockerfile: ./lo05_Dockerfile.wsgi
+    ports:
+      - 9090:9090
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - .env
+
+
+# docker-compose -f lo05_docker-compose.yaml up --build

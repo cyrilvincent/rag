@@ -1,0 +1,13 @@
+services:
+  langchain_api:
+    build:
+      context: .
+      dockerfile: ./lo03_Dockerfile.api
+    ports:
+      - 5000:5000
+    volumes:
+      - ./data:/app/data
+    env_file:
+      - .env
+
+# docker-compose -f lo03_docker-compose.yaml up --build

@@ -22,5 +22,7 @@ transformers
 psycopg2
 dotenv
 pandas
+uvicorn
+fastapi
 
 

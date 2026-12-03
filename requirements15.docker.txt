@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-openai
+langchain-mistralai
+langchain-text-splitters
+langgraph
+langchain-tavily
+libmagic
+unstructured
+faiss-cpu
+mistralai
+dotenv
+uvicorn
+fastapi
+
+
