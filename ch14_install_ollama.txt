@@ -4,6 +4,7 @@ windows powershell : irm https://ollama.com/install.ps1 | iex
 linux : curl -fsSL https://ollama.com/install.sh | sh
 
 Start Ollama
+ollama pull ministral-3:3b
 ollama run ministral-3:3b
 ollam list
 
