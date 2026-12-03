@@ -47,3 +47,5 @@ services:
 volumes:
   ollama:
   open-webui:
+
+# docker-compose -f ch14_docker-compose.yaml up --build
